@@ -12,9 +12,9 @@ The following command will find ASCII art object in the file 'examples/text/008/
     1,1,4
 
 The output '1,1,4' means as follows.
-* The first number '1' means there is one ASCII art object.
-* The second number '1' means the starting line number is 1.
-* The third number '4' means the end line number is 4.
+* The first number '1' is the number of ASCII art objects found in the text.
+* The second number '1' is the starting line number of the found ASCII art.
+* The third number '4' is the end line number of the found ASCII art.
 
 We can print the extracted ASCII art object using the command 'aa_printer' as follows.
 
