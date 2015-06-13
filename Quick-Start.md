@@ -16,6 +16,7 @@ The output '1,1,4' means as follows.
     1,1,4
 
 The command 'aa_printer' prints the extracted ASCII art object.
+
     % ./build/bin/rls_aa_extractor j48 examples/model/RLS_W6.model 6 examples/text/008.txt | ./build/bin/aa_printer examples/text/008.txt
     1,4
     -----------------------------------
@@ -25,10 +26,12 @@ The command 'aa_printer' prints the extracted ASCII art object.
     　　　　　　ﾟ￣ﾟ　　ﾟ￣ﾟ 
     -----------------------------------
 
+In the next example, we use another example ASCII art extractor.
 
     % ./build/bin/rlsng_aa_extractor j48 examples/model/RLSNg_W4.model examples/ngrams/2grams_in_aa-non_aa.txt 4 examples/text/008.txt
     1,1,4
 
+We can print the extracted ASCII art object using aa_printer.
 
     % ./build/bin/rlsng_aa_extractor j48 examples/model/RLSNg_W4.model examples/ngrams/2grams_in_aa-non_aa.txt 4 examples/text/008.txt | ./build/bin/aa_printer examples/text/008.txt
     1,4
