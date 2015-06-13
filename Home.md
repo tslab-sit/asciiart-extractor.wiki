@@ -1,5 +1,5 @@
 # ASCII Art Extractors
-
+* [compile](compile)
 # Compile
 The following command will compile Java files and assemble a jar file and script files in the 'build' directory.
 You need [gradle](https://gradle.org/) to invoke the command.
