@@ -1,7 +1,8 @@
 # ASCII Art Extractors
 
 # Compile
-Type the following command. Then you will get binaries and shell scripts under the 'build' directory.
+The following command will compile Java files and assemble a jar file and script files into the 'build' directory.
+You need [gradle](https://gradle.org/) to invoke the command.
 
     % gradle build
 
