@@ -20,6 +20,13 @@ This command merge more than one [ARFF](https://weka.wikispaces.com/ARFF) files 
 
 ## J48DTMaker
 
+This command generates a decision tree from an ARFF file using [Weka](https://weka.wikispaces.com/) .
+
+    % J48DTMaker file.arff dtree
+
+It generates two files: a Java class file 'dtree.model' and a text file 'dtree.txt'.
+
+
 ## NgramDiff
 
 ## NgramExtractor
