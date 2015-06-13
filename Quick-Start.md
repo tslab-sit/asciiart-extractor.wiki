@@ -62,13 +62,43 @@ In the next example, we use another ASCII art extractor.
 
 We can print the extracted ASCII art object using the command 'aa_printer' as follows.
 
-    % ./build/bin/rlsng_aa_extractor j48 examples/model/RLSNg_W4.model examples/ngrams/2grams_in_aa-non_aa.txt 4 examples/text/008.txt | ./build/bin/aa_printer examples/text/008.txt
-    1,4
+    % ./build/bin/rlsng_aa_extractor j48 examples/model/RLSNg_W4.model 4 examples/ngrams/2grams_in_aa-non_aa.txt examples/text/sample.txt | ./build/bin/aa_printer examples/text/sample.txt
+    0,0
     -----------------------------------
-    　　　　　 ﾊ,,ﾊ　　ﾊ,,ﾊ 
-    　 ぃょぅ( =ﾟωﾟ)(ﾟωﾟ= )ぃょぅ 
-    　　　　　 ﾟTﾟ _)～ﾟTﾟ _)～ 
-    　　　　　　ﾟ￣ﾟ　　ﾟ￣ﾟ 
+    The following sentences are quoted from https://en.wikipedia.org/wiki/ASCII_art.
+    -----------------------------------
+    17,23
+    -----------------------------------
+    The following ASCII art is quoted from https://en.wikipedia.org/wiki/ASCII_art.
+    
+      |\_/|        ****************************    (\_/)
+     / @ @ \       *  "Purrrfectly pleasant"  *   (='.'=)
+    ( > º < )      *       Poppy Prinz        *   (")_(")
+     `>>x<<´       *   (pprinz@example.com)   *
+     /  O  \       ****************************
+    -----------------------------------
+    35,39
+    -----------------------------------
+    　 ∧＿∧　　／￣￣￣￣￣
+    　（　´∀｀）＜　オマエモナー
+    　（　　 　 ）　 ＼＿＿＿＿＿
+    　│ │ │
+    　（＿_）___）
+    -----------------------------------
+    53,64
+    -----------------------------------
+    (@@) (  ) (@)  ( )  @@    ()    @     O
+    (   )
+    (@@@@)
+    (    )
+    
+    (@@@)
+    ++         ------   ____                 ____________________
+    ||         |+-+ |   |   \@@@@@@@@@@@     |  ___ ___ ___ ___ |
+    /---------|| |  |   |    \@@@@@@@@@@@@@_ |  |_| |_| |_| |_| |
+    + ========  +-+ |   |                  | |__________________|
+    _|--/~\------/~\----|__________________|-|__________________|
+    //// O========O_/       (O)       (O)        (O)        (O)
     -----------------------------------
 
 
