@@ -7,15 +7,16 @@ Then type the following command. It will compile Java files and assemble a jar f
 
 # Run examples
 The following command will find ASCII art object in the file 'examples/text/008/txt'.
+
+    % ./build/bin/rls_aa_extractor j48 examples/model/RLS_W6.model 6 examples/text/008.txt
+    1,1,4
+
 The output '1,1,4' means as follows.
 * The first number '1' means there is one ASCII art object.
 * The second number '1' means the starting line number is 1.
 * The third number '4' means the end line number is 4.
 
-    % ./build/bin/rls_aa_extractor j48 examples/model/RLS_W6.model 6 examples/text/008.txt
-    1,1,4
-
-The command 'aa_printer' prints the extracted ASCII art object.
+We can print the extracted ASCII art object using the command 'aa_printer' as follows.
 
     % ./build/bin/rls_aa_extractor j48 examples/model/RLS_W6.model 6 examples/text/008.txt | ./build/bin/aa_printer examples/text/008.txt
     1,4
@@ -31,7 +32,7 @@ In the next example, we use another example ASCII art extractor.
     % ./build/bin/rlsng_aa_extractor j48 examples/model/RLSNg_W4.model examples/ngrams/2grams_in_aa-non_aa.txt 4 examples/text/008.txt
     1,1,4
 
-We can print the extracted ASCII art object using aa_printer.
+We can print the extracted ASCII art object using the command 'aa_printer' as follows.
 
     % ./build/bin/rlsng_aa_extractor j48 examples/model/RLSNg_W4.model examples/ngrams/2grams_in_aa-non_aa.txt 4 examples/text/008.txt | ./build/bin/aa_printer examples/text/008.txt
     1,4
