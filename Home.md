@@ -31,6 +31,13 @@ It generates two files: a Java class file 'dtree.model' and a text file 'dtree.t
 
 ## NgramExtractor
 
+This command extracts n-grams from given UTF-8 encoded text files.
+
+    % NgramExtractor 2 file1.txt file2.txt file3.txt > 2gram.txt
+
+It extracts 2-grams from the three files, which are file1.txt, file2.txt and file3.txt,  and outputs them into '2gram.txt'.
+
+
 ## RLSAAExtractor
 
 ## RLSAttrExtractor
