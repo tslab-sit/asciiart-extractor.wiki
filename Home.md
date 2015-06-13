@@ -13,6 +13,11 @@ All executable files are in the directory './build/bin'.
 
 ## ARFFMerger
 
+This command merge more than one [ARFF](https://weka.wikispaces.com/ARFF) files with same attributes.
+
+    % ARFFMerger file1.arff file2.arff > merged.arff
+
+
 ## J48DTMaker
 
 ## NgramDiff
