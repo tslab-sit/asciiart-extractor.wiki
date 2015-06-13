@@ -97,8 +97,8 @@ The output is of the form 'n,s1,e1,s2,e2, ..., sn,en'.
 ## RLSNgAttrExtractor
 The following command extracts attributes in the ARFF format from UTF-8 encoded ASCII art files using a maximum window size w.
 
-     % RLSNgAttrExtractor arff w asciiart ngrams.txt file1.txt file2.txt ... filen.txt > attr.arff
+     % RLSNgAttrExtractor arff w ngrams.txt asciiart file1.txt file2.txt ... filen.txt > attr.arff
 
 The following command extracts attributes in the ARFF format from UTF-8 encoded non-ASCII art files using a maximum window size w.
 
-     % RLSNgAttrExtractor arff w non_asciiart ngrams.txt file1.txt file2.txt ... filen.txt > attr.arff
+     % RLSNgAttrExtractor arff w ngrams.txt non_asciiart file1.txt file2.txt ... filen.txt > attr.arff
