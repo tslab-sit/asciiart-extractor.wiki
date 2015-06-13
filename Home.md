@@ -64,13 +64,13 @@ The output is of the form 'n,s1,e1,s2,e2, ..., sn,en'.
 
 ## RLSAttrExtractor
 
-The following command extracts attributes in the ARFF format from UTF-8 encoded ASCII art files using a maximum window size w.
+The following command extracts attributes in the ARFF format from UTF-8 encoded ASCII art files using a maximum window size w, and outputs the attributes to an ARFF file 'attr.arff'.
 
-     % RLSAttrExtractor arff w asciiart file1.txt file2.txt ... filen.txt > attr.arff
+     % RLSAttrExtractor arff w asciiart file1.txt ... filen.txt > attr.arff
 
-The following command extracts attributes in the ARFF format from UTF-8 encoded non-ASCII art files using a maximum window size w.
+The following command extracts attributes in the ARFF format from UTF-8 encoded non-ASCII art files using a maximum window size w, and outputs the attributes to an ARFF file 'attr.arff'.
 
-     % RLSAttrExtractor arff w non_asciiart file1.txt file2.txt ... filen.txt > attr.arff
+     % RLSAttrExtractor arff w non_asciiart file1.txt ... filen.txt > attr.arff
 
 
 ## RLSNgAAExtractor
@@ -95,10 +95,10 @@ The output is of the form 'n,s1,e1,s2,e2, ..., sn,en'.
 * Each pair of si and ei represents the starting line number and the end line number of the i-th ASCII art object. The line number starts from 0.
 
 ## RLSNgAttrExtractor
-The following command extracts attributes in the ARFF format from UTF-8 encoded ASCII art files using a maximum window size w and a n-gram list 'ngrams.txt'.
+The following command extracts attributes in the ARFF format from UTF-8 encoded ASCII art files using a maximum window size w and a n-gram list 'ngrams.txt', and outputs the attributes to an ARFF file 'attr.arff'.
 
      % RLSNgAttrExtractor arff w ngrams.txt asciiart file1.txt ... filen.txt > attr.arff
 
-The following command extracts attributes in the ARFF format from UTF-8 encoded non-ASCII art files using a maximum window size w and a n-gram list 'ngrams.txt'
+The following command extracts attributes in the ARFF format from UTF-8 encoded non-ASCII art files using a maximum window size w and a n-gram list 'ngrams.txt', and outputs the attributes to an ARFF file 'attr.arff'.
 
      % RLSNgAttrExtractor arff w ngrams.txt non_asciiart file1.txt ... filen.txt > attr.arff
