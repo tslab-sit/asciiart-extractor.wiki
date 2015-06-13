@@ -56,8 +56,9 @@ We can print the extracted ASCII art object using the command 'aa_printer' as fo
 
 In the next example, we use another ASCII art extractor.
 
-    % ./build/bin/rlsng_aa_extractor j48 examples/model/RLSNg_W4.model examples/ngrams/2grams_in_aa-non_aa.txt 4 examples/text/sample.txt
-    1,1,4
+    % ./build/bin/rlsng_aa_extractor j48 examples/model/RLSNg_W4.model 4 examples/ngrams/2grams_in_aa-non_aa.txt  examples/text/sample.txt
+    4,0,0,17,23,35,39,53,64
+
 
 We can print the extracted ASCII art object using the command 'aa_printer' as follows.
 
