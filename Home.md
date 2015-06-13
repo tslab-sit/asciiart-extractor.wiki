@@ -1,4 +1,4 @@
-This is a wiki for ASCII Art Extractors.
+This is a Wiki for ASCII Art Extractors.
 
 * [Quick Start](Quick Start)
 * [Install](Install)
