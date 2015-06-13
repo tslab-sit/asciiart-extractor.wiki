@@ -8,5 +8,5 @@ Then type the following command. It will compile Java files and assemble a jar f
 # Setup
 All executable files will be stored in the directory './build/bin'.
 Add the absolute path of './build/bin' to your command search path if you need.
-Or type './build/bin/RLSAAExtractor' for example to invoke commands.
+
 
