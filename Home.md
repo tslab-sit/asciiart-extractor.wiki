@@ -1,4 +1,4 @@
 This is a wiki for ASCII Art Extractors.
 
-* [Compile](Compile)
+* [Install](Install)
 * [Commands](Commands)
