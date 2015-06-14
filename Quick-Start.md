@@ -61,6 +61,7 @@ In the next example, we use another ASCII art extractor.
 
 
 We can print the extracted ASCII art object using the command 'aa_printer' as follows.
+In this example, sentences with URLs are included in extracted ASCII art objects.
 
     % ./build/bin/rlsng_aa_extractor j48 examples/model/RLSNg_W4.model 4 examples/ngrams/2grams_in_aa-non_aa.txt examples/text/sample.txt | ./build/bin/aa_printer examples/text/sample.txt
     0,0
