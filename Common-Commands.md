@@ -24,6 +24,7 @@ It outputs n-grams in 'ngrams_a.txt', but not in 'ngrams_b.txt' into 'ngarms_a-b
 ## ngram_extractor
 
 This command extracts n-grams from given UTF-8 encoded text files.
+The first argument specifies the length of a n-gram.
 
     % ngram_extractor 2 file1.txt file2.txt file3.txt > 2grams.txt
 
