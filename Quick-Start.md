@@ -19,7 +19,7 @@ The output '3,19,23,35,39,53,64' means as follows.
 * The next two numbers '53' and '64' are the starting line number and the end line number of the third ASCII art.
 
 
-We can print the extracted ASCII art object using the command 'aa_printer' as follows.
+We can print the extracted ASCII art objects using the command 'aa_printer' as follows.
 
     % ./build/bin/rls_aa_extractor j48 examples/model/RLS_W6.model 6 examples/text/sample.txt | ./build/bin/aa_printer examples/text/sample.txt
     19,23
@@ -61,7 +61,7 @@ In the next example, we use another ASCII art extractor.
     4,0,0,17,23,35,39,53,64
 
 
-We can print the extracted ASCII art object using the command 'aa_printer' as follows.
+We can print the extracted ASCII art objects using the command 'aa_printer' as follows.
 In this example, sentences with URLs are extracted as ASCII art objects.
 
     % ./build/bin/rlsng_aa_extractor j48 examples/model/RLSNg_W4.model 4 examples/ngrams/2grams_in_aa-non_aa.txt examples/text/sample.txt | ./build/bin/aa_printer examples/text/sample.txt
