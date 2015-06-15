@@ -15,7 +15,7 @@ It generates two files: a Java class file 'dtree.model' and a text file 'dtree.t
 
 
 ## ngram_diff
-This command output differences of two n-gram files.
+This command outputs differences of two n-gram files.
 
     % ngram_diff ngrams_a.txt ngrams_b.txt > ngrams_a-b.txt
 
