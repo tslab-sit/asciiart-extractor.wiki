@@ -1,6 +1,6 @@
 ## arff_merger
 
-This command merge more than one [ARFF](https://weka.wikispaces.com/ARFF) files with same attributes.
+This command merge one or more [ARFF](https://weka.wikispaces.com/ARFF) files with same attributes.
 
     % arff_merger file1.arff file2.arff > merged.arff
 
