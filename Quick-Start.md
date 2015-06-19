@@ -19,7 +19,7 @@ The output '3,19,23,35,39,53,64' means as follows.
 * The next two numbers '19' and '23' are the starting line number and the end line number of the first ASCII art.
 * The next two numbers '35' and '39' are the starting line number and the end line number of the second ASCII art.
 * The next two numbers '53' and '64' are the starting line number and the end line number of the third ASCII art.
-
+The line number starts from 0.
 
 We can print the extracted ASCII art objects using the command 'aa_printer' as follows.
 
