@@ -2,14 +2,14 @@
 
 This command merge one or more [ARFF](https://weka.wikispaces.com/ARFF) files with same attributes.
 
-    % arff_merger file1.arff file2.arff > merged.arff
+    % arff_merger file_asciiart.arff file_non_asciiart.arff > merged.arff
 
 
 ## j48_dt_maker
 
 This command generates a decision tree from an ARFF file using [Weka](https://weka.wikispaces.com/) .
 
-    % j48_dt_maker file.arff dtree
+    % j48_dt_maker merged.arff dtree
 
 It generates two files: a Java class file 'dtree.model' and a text file 'dtree.txt'.
 
