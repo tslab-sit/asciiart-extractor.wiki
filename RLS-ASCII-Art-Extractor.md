@@ -21,8 +21,8 @@ The output is of the form 'n,s1,e1,s2,e2, ..., sn,en'.
 
 The following command extracts attributes in the ARFF format from UTF-8 encoded ASCII art files using a maximum window size w, and outputs the attributes to an ARFF file 'attr.arff'.
 
-     % rls_attr_extractor arff w asciiart file1.txt ... filen.txt > attr.arff
+     % rls_attr_extractor arff w asciiart file1.txt ... filen.txt > attr_asciiart.arff
 
 The following command extracts attributes in the ARFF format from UTF-8 encoded non-ASCII art files using a maximum window size w, and outputs the attributes to an ARFF file 'attr.arff'.
 
-     % rls_attr_extractor arff w non_asciiart file1.txt ... filen.txt > attr.arff
+     % rls_attr_extractor arff w non_asciiart file1.txt ... filen.txt > attr_non_asciiart.arff
