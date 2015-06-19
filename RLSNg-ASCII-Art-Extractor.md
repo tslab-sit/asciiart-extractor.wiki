@@ -3,7 +3,7 @@
 This command extracts ASCII art objects from a UTF-8 encoded text file.
 This algorithm uses the following three attributes.
 
-* The compression ration by Run-Length Encoding
+* The compression ratio by Run-Length Encoding
 * The number of lines of the text
 * The size of the text
 * The number of n-grams in the text included in the n-gram list
