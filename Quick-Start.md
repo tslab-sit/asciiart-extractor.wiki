@@ -119,7 +119,13 @@ In this example, we assume that
 * There exist non-ASCCI art files with suffix 'txt' int the directory 'na'.
 * We use 6 as the window size.
 
-As a result, we get an attribute file 'merged.arff'.
+As a result, we get an attribute file 'merged.arff' as follows.
+
+    % j48_dt_maker merged.arff RLS_W6.model
+
+We get a model 'RLS_W6.model' which is a decision tree implemented in Java.
+
+When you use the model 'RLS_W6.model', type as follows.
 
 
 ### Creation of Model 
