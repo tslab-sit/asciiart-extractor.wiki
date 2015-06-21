@@ -108,6 +108,17 @@ In this example, sentences with URLs are extracted as ASCII art objects.
 
 # How to create your own model
 ## RLS ASCII Art Extractor
+At first, decide the window size. In the following, we use 6 as the window size.
+
+Then we extract attributes from ASCII art files and non-ASCI art files.
+* Put your ASCCI art files with suffix 'txt' into a directory 'aa'.
+* Put your non-ASCCI art files with suffix 'txt' into a directory 'na'.
+* Type the following commands.
+
+    % aa_extractor 6 ascii_art aa/*.txt > aa.arff
+    % aa_extractor 6 non_ascii_art na/*.txt > na.arff
+
 
 ## RLSNg ASCII Art Extractor
 
+% ngram_extractor 2 file1.txt file2.txt file3.txt > 2grams.txt
