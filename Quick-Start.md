@@ -127,7 +127,7 @@ Next, we create a model 'RLS_W6.model' which is a decision tree implemented in J
 
 When you extract ASCII art object using the model 'RLS_W6.model', type as follows.
 
-    % ./build/bin/rls_aa_extractor j48 examples/model/RLS_W6.model 6 text_with_aa.txt
+    % rls_aa_extractor j48 RLS_W6.model 6 text_with_aa.txt
 
 
 ### Creation of Model 
