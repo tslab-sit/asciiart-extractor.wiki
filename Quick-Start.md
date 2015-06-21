@@ -108,24 +108,26 @@ In this example, sentences with URLs are extracted as ASCII art objects.
 
 # How to create your own model
 ## RLS ASCII Art Extractor
-At first, we extract attributes from ASCII art files and non-ASCI art files as follows.
+Frist, we extract attributes from ASCII art files and non-ASCI art files as follows.
 
     % rls_attr_extractor arff 6 asciiart aa/*.txt > aa.arff
     % rls_attr_extractor arff 6 non_asciiart na/*.txt > na.arff
     % arff_merger aa.arff na.arff > merged.arff
 
 In this example, we assume that
-* There exist ASCCI art files with suffix 'txt' in the directory 'aa'.
-* There exist non-ASCCI art files with suffix 'txt' int the directory 'na'.
+* ASCCI art files with suffix 'txt' are stored in the directory 'aa'.
+* Non-ASCCI art files with suffix 'txt' are stored in the directory 'na'.
 * We use 6 as the window size.
 
-As a result, we get an attribute file 'merged.arff' as follows.
+As a result, we get an attribute file 'merged.arff'.
+
+Next, we create a model 'RLS_W6.model' which is a decision tree implemented in Java as follows.
 
     % j48_dt_maker merged.arff RLS_W6.model
 
-We get a model 'RLS_W6.model' which is a decision tree implemented in Java.
+When you extract ASCII art object using the model 'RLS_W6.model', type as follows.
 
-When you use the model 'RLS_W6.model', type as follows.
+    % ./build/bin/rls_aa_extractor j48 examples/model/RLS_W6.model 6 text_with_aa.txt
 
 
 ### Creation of Model 
