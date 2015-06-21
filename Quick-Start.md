@@ -130,10 +130,6 @@ When you extract ASCII art object using the model 'RLS_W6.model', type as follow
     % rls_aa_extractor j48 RLS_W6.model 6 text_with_aa.txt
 
 
-### Creation of Model 
-
-
-
 ## RLSNg ASCII Art Extractor
 
 % ngram_extractor 2 file1.txt file2.txt file3.txt > 2grams.txt
