@@ -115,9 +115,9 @@ Then we extract attributes from ASCII art files and non-ASCI art files.
 * Put your non-ASCCI art files with suffix 'txt' into a directory 'na'.
 * Type the following commands.
 
-    % aa_extractor 6 ascii_art aa/*.txt > aa.arff
-    % aa_extractor 6 non_ascii_art na/*.txt > na.arff
-
+    % rls_attr_extractor arff 6 asciiart aa/*.txt > aa.arff
+    % rls_attr_extractor arff 6 non_asciiart na/*.txt > na.arff
+    % arff_merger aa.arff na.arff > attr.arff
 
 ## RLSNg ASCII Art Extractor
 
