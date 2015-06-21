@@ -106,4 +106,8 @@ In this example, sentences with URLs are extracted as ASCII art objects.
     //// O========O_/       (O)       (O)        (O)        (O)
     -----------------------------------
 
+# How to create your own model
+## RLS AA Extractor
+
+## RLSNg AA Extractor
 
