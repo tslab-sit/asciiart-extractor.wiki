@@ -134,7 +134,7 @@ In this example, we assume that
 * We use 6 as the window size.
 * We use 2-grams as n-grams.
 
-First, we create an ngram file, and get a 2-gram file '2grams_in_aa-non_aa.txt' as follows.
+First, we create an ngram file '2grams_in_aa-non_aa.txt' as follows.
 
     % ngram_extractor 2 aa/*.txt > 2grams_in_aa.txt
     % ngram_extractor 2 na/*.txt > 2grams_in_non_aa.txt
