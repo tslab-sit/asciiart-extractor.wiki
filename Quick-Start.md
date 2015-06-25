@@ -12,19 +12,19 @@ The following command will find ASCII art objects in the file 'examples/text/008
 (As the command line is long, scroll text box horizontally to see the right end of the command line.)
 
     % ./build/bin/rls_aa_extractor j48 examples/model/RLS_W6.model 6 examples/text/sample.txt
-    3,19,23,35,39,53,64
+    3,19,23,36,40,55,66
 
-The output '3,19,23,35,39,53,64' means as follows.
+The output '3,19,23,36,40,55,66' means as follows.
 * The first number '3' is the number of ASCII art objects found in the text.
 * The next two numbers '19' and '23' are the starting line number and the end line number of the first ASCII art.
-* The next two numbers '35' and '39' are the starting line number and the end line number of the second ASCII art.
-* The next two numbers '53' and '64' are the starting line number and the end line number of the third ASCII art.
+* The next two numbers '36' and '40' are the starting line number and the end line number of the second ASCII art.
+* The next two numbers '55' and '66' are the starting line number and the end line number of the third ASCII art.
 
 The line number starts from 0.
 
 We can print the extracted ASCII art objects using the command 'aa_printer' as follows.
 
-    % ./build/bin/rls_aa_extractor j48 examples/model/RLS_W6.model 6 examples/text/sample.txt | ./build/bin/aa_printer examples/text/sample.txt
+    % ./build/bin/rls_aa_extractor j48 examples/model/RLS_W6.model 6 examples/text/sample.txt | ./build/bin/aa_printer examples/text/sample.txt 
     19,23
     -----------------------------------
       |\_/|        ****************************    (\_/)
@@ -33,7 +33,7 @@ We can print the extracted ASCII art objects using the command 'aa_printer' as f
      `>>x<<´       *   (pprinz@example.com)   *
      /  O  \       ****************************
     -----------------------------------
-    35,39
+    36,40
     -----------------------------------
     　 ∧＿∧　　／￣￣￣￣￣
     　（　´∀｀）＜　オマエモナー
@@ -41,7 +41,7 @@ We can print the extracted ASCII art objects using the command 'aa_printer' as f
     　│ │ │
     　（＿_）___）
     -----------------------------------
-    53,64
+    55,66
     -----------------------------------
     (@@) (  ) (@)  ( )  @@    ()    @     O
     (   )
@@ -56,7 +56,6 @@ We can print the extracted ASCII art objects using the command 'aa_printer' as f
     _|--/~\------/~\----|__________________|-|__________________|
     //// O========O_/       (O)       (O)        (O)        (O)
     -----------------------------------
-
 
 In the next example, we use another ASCII art extractor.
 
