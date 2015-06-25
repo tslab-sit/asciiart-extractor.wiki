@@ -106,28 +106,51 @@ In this example, sentences with URLs are extracted as ASCII art objects.
 
 # How to create your own model
 ## RLS ASCII Art Extractor
-Frist, we extract attributes from ASCII art files and non-ASCI art files as follows.
-
-    % rls_attr_extractor arff 6 asciiart aa/*.txt > aa.arff
-    % rls_attr_extractor arff 6 non_asciiart na/*.txt > na.arff
-    % arff_merger aa.arff na.arff > merged.arff
-
 In this example, we assume that
 * ASCCI art files with suffix 'txt' are stored in the directory 'aa'.
 * Non-ASCCI art files with suffix 'txt' are stored in the directory 'na'.
 * We use 6 as the window size.
 
-As a result, we get an attribute file 'merged.arff'.
+Frist, we extract attributes from ASCII art files and non-ASCI art files, 
+and get an attribute file 'merged.arff' as follows.
+
+    % rls_attr_extractor arff 6 asciiart aa/*.txt > aa.arff
+    % rls_attr_extractor arff 6 non_asciiart na/*.txt > na.arff
+    % arff_merger aa.arff na.arff > merged.arff
 
 Next, we create a model 'RLS_W6.model' which is a decision tree implemented in Java as follows.
 
     % j48_dt_maker merged.arff RLS_W6.model
 
-When you extract ASCII art object using the model 'RLS_W6.model', type as follows.
+When you extract ASCII art objects using the model 'RLS_W6.model', type as follows.
 
     % rls_aa_extractor j48 RLS_W6.model 6 text_with_aa.txt
 
 
 ## RLSNg ASCII Art Extractor
+In this example, we assume that
+* ASCCI art files with suffix 'txt' are stored in the directory 'aa'.
+* Non-ASCCI art files with suffix 'txt' are stored in the directory 'na'.
+* We use 6 as the window size.
+* We use 2-grams as n-grams.
 
-% ngram_extractor 2 file1.txt file2.txt file3.txt > 2grams.txt
+First, we create an ngram file, and get a 2-gram file '2grams_in_aa-non_aa.txt' as follows.
+
+    % ngram_extractor 2 aa/*.txt > 2grams_in_aa.txt
+    % ngram_extractor 2 na/*.txt > 2grams_in_non_aa.txt
+    % ngram_diff 2grams_in_aa 2grams_in_na > 2grams_in_aa-non_aa.txt
+
+Next, we extract attributes from ASCII art files and non-ASCI art files, 
+and get an attribute file 'merged.arff' as follows.
+
+    % rlsng_attr_extractor arff 6 2grams_in_aa-non_aa.txt asciiart aa/*.txt > aa.arff
+    % rlsng_attr_extractor arff 6 2grams_in_aa-non_aa.txt non_asciiart na/*.txt > na.arff
+    % arff_merger aa.arff na.arff > merged.arff
+
+Then we create a model 'RLSNg_W6.model' which is a decision tree implemented in Java as follows.
+
+    % j48_dt_maker merged.arff RLSNg_W6.model
+
+When you extract ASCII art objects using the model 'RLSNg_W6.model', type as follows.
+
+    % rlsng_aa_extractor j48 RLSNg_W6.model 6 2grams_in_aa-non_aa.txt text_with_aa.txt
