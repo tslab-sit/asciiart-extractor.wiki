@@ -8,7 +8,7 @@ It will compile Java files, and create a jar file and script files in the 'build
     % gradle build
 
 # Run Examples
-The following command will find ASCII art objects in the file 'examples/text/008/txt'.
+The following command will find ASCII art objects in the file 'examples/text/sample.txt'.
 (As the command line is long, scroll text box horizontally to see the right end of the command line.)
 
     % ./build/bin/rls_aa_extractor j48 examples/model/RLS_W6.model 6 examples/text/sample.txt
