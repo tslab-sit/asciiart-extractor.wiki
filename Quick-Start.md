@@ -154,3 +154,32 @@ Then we create a model 'RLSNg_W6.model' which is a decision tree implemented in 
 When you extract ASCII art objects using the model 'RLSNg_W6.model', type as follows.
 
     % rlsng_aa_extractor j48 RLSNg_W6.model 6 2grams_in_aa-non_aa.txt text_with_aa.txt
+
+
+## RLSKsNg ASCII Art Extractor
+In this example, we assume that
+* ASCCI art files with suffix 'txt' are stored in the directory 'aa'.
+* Non-ASCCI art files with suffix 'txt' are stored in the directory 'na'.
+* We use 6 as the window size.
+* We use 1-skip-2-grams as k-skip-n-grams.
+
+First, we create an k-skip-n-gram file '1skip2grams_in_aa-non_aa.txt' as follows.
+
+    % kskip_ngram_extractor 1 2 aa/*.txt > 1skip2grams_in_aa.txt
+    % kskip_ngram_extractor 1 2 na/*.txt > 1skip2grams_in_non_aa.txt
+    % ngram_diff 1skip2grams_in_aa 1skip2grams_in_na > 1skip2grams_in_aa-non_aa.txt
+
+Next, we extract attributes from ASCII art files and non-ASCI art files, 
+and get an attribute file 'merged.arff' as follows.
+
+    % rlsksng_attr_extractor arff 6 1skip2grams_in_aa-non_aa.txt asciiart aa/*.txt > aa.arff
+    % rlsksng_attr_extractor arff 6 1skip2grams_in_aa-non_aa.txt non_asciiart na/*.txt > na.arff
+    % arff_merger aa.arff na.arff > merged.arff
+
+Then we create a model 'RLSKsNg_W6.model' which is a decision tree implemented in Java as follows.
+
+    % j48_dt_maker merged.arff RLSKsNg_W6.model
+
+When you extract ASCII art objects using the model 'RLSKsNg_W6.model', type as follows.
+
+    % rlsksng_aa_extractor j48 RLSKsNg_W6.model 6 1skip2grams_in_aa-non_aa.txt text_with_aa.txt
