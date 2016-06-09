@@ -120,7 +120,7 @@ and get an attribute file 'merged.arff' as follows.
 
 Next, we create a model 'RLS_W6.model' which is a decision tree implemented in Java as follows.
 
-    % j48_dt_maker merged.arff RLS_W6.model
+    % j48_dt_maker merged.arff RLS_W6
 
 When you extract ASCII art objects using the model 'RLS_W6.model', type as follows.
 
@@ -149,7 +149,7 @@ and get an attribute file 'merged.arff' as follows.
 
 Then we create a model 'RLSNg_W6.model' which is a decision tree implemented in Java as follows.
 
-    % j48_dt_maker merged.arff RLSNg_W6.model
+    % j48_dt_maker merged.arff RLSNg_W6
 
 When you extract ASCII art objects using the model 'RLSNg_W6.model', type as follows.
 
@@ -178,7 +178,7 @@ and get an attribute file 'merged.arff' as follows.
 
 Then we create a model 'RLSKsNg_W6.model' which is a decision tree implemented in Java as follows.
 
-    % j48_dt_maker merged.arff RLSKsNg_W6.model
+    % j48_dt_maker merged.arff RLSKsNg_W6
 
 When you extract ASCII art objects using the model 'RLSKsNg_W6.model', type as follows.
 
