@@ -172,8 +172,8 @@ First, we create an k-skip-n-gram file '1skip2grams_in_aa-non_aa.txt' as follows
 Next, we extract attributes from ASCII art files and non-ASCI art files, 
 and get an attribute file 'merged.arff' as follows.
 
-    % rlsksng_attr_extractor arff 6 1skip2grams_in_aa-non_aa.txt asciiart aa/*.txt > aa.arff
-    % rlsksng_attr_extractor arff 6 1skip2grams_in_aa-non_aa.txt non_asciiart na/*.txt > na.arff
+    % rlsksng_attr_extractor arff 6 1 1skip2grams_in_aa-non_aa.txt asciiart aa/*.txt > aa.arff
+    % rlsksng_attr_extractor arff 6 1 1skip2grams_in_aa-non_aa.txt non_asciiart na/*.txt > na.arff
     % arff_merger aa.arff na.arff > merged.arff
 
 Then we create a model 'RLSKsNg_W6.model' which is a decision tree implemented in Java as follows.
