@@ -182,4 +182,4 @@ Then we create a model 'RLSKsNg_W6.model' which is a decision tree implemented i
 
 When you extract ASCII art objects using the model 'RLSKsNg_W6.model', type as follows.
 
-    % rlsksng_aa_extractor j48 RLSKsNg_W6.model 6 1skip2grams_in_aa-non_aa.txt text_with_aa.txt
+    % rlsksng_aa_extractor j48 RLSKsNg_W6.model 6 1 1skip2grams_in_aa-non_aa.txt text_with_aa.txt
