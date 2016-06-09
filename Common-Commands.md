@@ -29,3 +29,12 @@ The first argument specifies the length of a n-gram.
     % ngram_extractor 2 file1.txt file2.txt file3.txt > 2grams.txt
 
 It extracts 2-grams from the three files, which are file1.txt, file2.txt and file3.txt,  and outputs them into '2grams.txt'.
+
+## kskip_ngram_extractor
+
+This command extracts k-skip-n-grams from given UTF-8 encoded text files.
+The first two arguments specifies k and n of k-skip-n-gram.
+
+    % kskip_ngram_extractor 1 2 file1.txt file2.txt file3.txt > 1skip2grams.txt
+
+It extracts 1-skip-2-grams from the three files, which are file1.txt, file2.txt and file3.txt,  and outputs them into '1skip2grams.txt'.
